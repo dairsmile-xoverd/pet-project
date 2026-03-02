@@ -73,7 +73,7 @@ const Profile = () => {
       setError(newErrors)
       return
     }
-
+    dasdaqq
     const idCurrentUser = localStorage.getItem('userId')
 
     if (!idCurrentUser) return
@@ -95,7 +95,7 @@ const Profile = () => {
   const handleClick = () => {
     fileInputRef.current.click()
   }
-  
+
   console.log(image)
   const handleFileChange = (e) => {
     const file = e.target.files[0]
