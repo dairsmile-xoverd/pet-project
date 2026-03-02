@@ -73,7 +73,7 @@ const Profile = () => {
       setError(newErrors)
       return
     }
-    dasdaqq
+    
     const idCurrentUser = localStorage.getItem('userId')
 
     if (!idCurrentUser) return
