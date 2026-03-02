@@ -1,0 +1,21 @@
+.mainLayout {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 4em;
+}
+
+.user {
+  position: absolute;
+  top: 4em;
+  right: 12px;
+}
+
+.outlet {
+  flex-direction: column;
+  width: 85%;
+  background-color: rgba(218, 218, 218, 0.977);
+  border-radius: 10px;
+  margin: 0 auto;
+  padding: 12px;
+}

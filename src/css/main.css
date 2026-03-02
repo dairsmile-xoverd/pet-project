@@ -1,0 +1,22 @@
+.header {
+    margin-left: 50px;
+    margin-right: 50px;
+    color: chocolate;
+    text-align: center;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    border-color: blueviolet;
+}
+
+
+
+.deleteButton {
+    position: absolute;
+    right: 1px;
+    top: 1px;
+    background-color: #00000000;
+    border-width: 0;
+}
+
+.deleteIcon {
+ max-width: 30px;   
+}

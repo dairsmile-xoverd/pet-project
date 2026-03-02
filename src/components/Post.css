@@ -1,0 +1,7 @@
+.post {
+ background-color: rgb(28, 0, 111);
+  max-width: 50%;
+  margin: 25px auto;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgb(34, 255, 0);
+}

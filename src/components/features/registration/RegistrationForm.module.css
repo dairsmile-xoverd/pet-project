@@ -1,0 +1,45 @@
+.form {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  max-width: 400px; /* ограничиваем ширину формы */
+  margin: 0 auto; /* по центру страницы */
+  padding: 24px;
+  background-color: #f8f8ff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.registrationButton {
+  transition: all 1s ease;
+}
+
+.registrationButtonShiftRight {
+  transform: translateX(70px);
+}
+
+.backButtonLeft {
+  transform: translateX(-70px);
+}
+
+.widthButton {
+  width: 190px;
+}
+
+.newWidthButton {
+  width: 60px;
+}
+
+.loginButton {
+  transition: all 1s ease;
+}
+
+.loginButtonShiftLeft {
+  transform: translateX(-50px);
+}
+
+.loginButtonFade {
+  opacity: 0;
+  pointer-events: none;
+}

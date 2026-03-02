@@ -1,0 +1,44 @@
+.userCard {
+  position: relative; /* база для абсолютной кнопки */
+  display: flex;
+  width: 50%;
+  margin: 8px 16px;
+  padding: 5px 12px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  transform-origin: center center;
+  background-color: rgb(160, 160, 160);
+  border-radius: 12px;
+  cursor: pointer;
+  transition:
+    transform 0.5s ease,
+    background-color 0.2 ease;
+}
+
+.userCard:hover {
+  transform: scale(1.01);
+  background-color: rgb(170, 205, 255);
+}
+
+.userCard:active:not(:has(.profileIcon:active)) {
+  transform: translateY(3px);
+}
+
+.login {
+  margin: auto 12px;
+}
+
+.profileIcon {
+  background: none;
+  border: none;
+  padding: 0;
+  transition: 0.15s ease;
+}
+
+.profileIcon:hover {
+  color: rgb(62, 165, 165);
+}
+
+.profileIcon:active {
+  transform: translateY(3px);
+  color: rgb(165, 62, 62);
+}

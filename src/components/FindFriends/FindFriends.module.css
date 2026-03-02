@@ -1,0 +1,9 @@
+.usersGrid {
+  max-height: 900px;      /* ограничиваем высоту */
+  overflow-y: auto;       /* включаем прокрутку вниз */
+
+  display: grid;
+  grid-template-columns: repeat(1, 1fr);
+}
+
+

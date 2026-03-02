@@ -1,0 +1,44 @@
+h1 {
+  color: cornflowerblue;
+  text-align: center;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.authorizedButton {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #6b5bff, #8e94f2);
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+.authorizedButton:hover {
+  color: white;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+  background: linear-gradient(135deg, #8e94f2, #6b5bff);
+}
+
+.authorizedButton:active {
+  transform: translateY(0px);
+  box-shadow: 0 3px 5px rgba(0, 0, 0, 0.15);
+}
+
+.clear-button {
+  border-width: 0;
+  max-height: 2em;
+  margin-top: 6%;
+  background: none;
+}
+

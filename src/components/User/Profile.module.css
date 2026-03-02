@@ -1,0 +1,25 @@
+.form {
+  position: relative;
+  display: flex;
+  flex-direction: column; /* вертикальная раскладка полей */
+  gap: 16px; /* расстояние между input */
+  width: 40%; /* ограничиваем ширину формы */
+  margin: 0 auto; /* по центру страницы */
+  padding: 24px;
+  background-color: #f8f8ff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.profileIcon {
+  margin: 0 auto;
+}
+
+.profileIcon:hover {
+  color: rgb(62, 165, 165);
+}
+
+.profileIcon:active {
+  transform: translateY(3px);
+  color: rgb(165, 62, 62);
+}

@@ -1,0 +1,58 @@
+.inputWrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+.input {
+  width: 100%;
+  padding: 10px 40px 10px 14px;
+  font-size: 16px;
+  border: 1.5px solid #ccc; /* default серый */
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: #fff;
+  color: #333;
+  margin-top: 12px;
+}
+
+.clearBtn {
+  position: absolute; /* 🔥 внутри input */
+  top: 20px; /* выравнивание по вертикали */
+  right: 12px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  color: #999;
+}
+
+/* При наведении курсора */
+.input:hover {
+  border-color: #6b5bff; /* легкая подсветка */
+  box-shadow: 0 4px 6px rgba(107, 91, 255, 0.2);
+}
+
+/* Когда поле в фокусе */
+.input:focus {
+  border-color: #6b5bff; /* активная подсветка */
+  box-shadow: 0 4px 8px rgba(107, 91, 255, 0.25);
+}
+
+.input.error {
+  border-color: #ff4d4f; /* красная рамка */
+  background-color: #fff5f5; /* светло-розовый фон */
+  box-shadow: 0 0 6px rgba(255, 77, 79, 0.4);
+}
+
+.errorText {
+  color: #ff4d4f;
+  font-size: 13px;
+  margin-top: 4px;
+  font-weight: 500;
+  line-height: 1.2;
+  min-height: 10px; /* чтобы текст не прыгал */
+  transition: all 0.3s ease;
+}
